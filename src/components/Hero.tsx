@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import profilePhoto from "@/assets/B.jpg";
+import profilePhoto from "@/assets/ANA.jpg";
 
 const Hero = () => {
   const handleScroll = (id: string) => {
